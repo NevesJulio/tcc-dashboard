@@ -2,6 +2,7 @@ export interface Researcher { id:string; name:string; institution:string; countr
 export interface Evaluation { favorite:boolean; notes:string }
 export type Evaluations = Record<string, Evaluation>;
 export type TaskStatus = 'A fazer' | 'Em andamento' | 'Concluído';
-export interface Task { id:string; title:string; category:string; status:TaskStatus }
+export type TaskPriority = 'Crítica' | 'Alta' | 'Normal';
+export interface Task { id:string; title:string; category:string; status:TaskStatus; priority?:TaskPriority; deadline?:string; description?:string; items?:string[]; url?:string }
 export interface DocumentLink { title:string; category:string; description:string; url:string|null }
-export type Page = 'overview'|'committee'|'documents'|'experiments'|'timeline'|'about'|'mural';
+export type Page = 'overview'|'committee'|'documents'|'experiments'|'timeline'|'about'|'mural'|'writing';

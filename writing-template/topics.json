@@ -1,0 +1,248 @@
+[
+  {
+    "id": "resumo",
+    "chapter": "Elementos pré-textuais",
+    "title": "Resumo",
+    "kind": "manuscript"
+  },
+  {
+    "id": "abstract",
+    "chapter": "Elementos pré-textuais",
+    "title": "Abstract",
+    "kind": "manuscript"
+  },
+  {
+    "id": "1-1-contextualizacao-do-eletrocardiograma",
+    "chapter": "1 INTRODUÇÃO",
+    "title": "1.1 Contextualização do eletrocardiograma",
+    "kind": "manuscript"
+  },
+  {
+    "id": "1-2-problema-de-pesquisa",
+    "chapter": "1 INTRODUÇÃO",
+    "title": "1.2 Problema de pesquisa",
+    "kind": "manuscript"
+  },
+  {
+    "id": "1-3-hipotese-e-proposta",
+    "chapter": "1 INTRODUÇÃO",
+    "title": "1.3 Hipótese e proposta",
+    "kind": "manuscript"
+  },
+  {
+    "id": "1-4-contribuicoes-do-trabalho",
+    "chapter": "1 INTRODUÇÃO",
+    "title": "1.4 Contribuições do trabalho",
+    "kind": "manuscript"
+  },
+  {
+    "id": "1-5-organizacao-do-trabalho",
+    "chapter": "1 INTRODUÇÃO",
+    "title": "1.5 Organização do trabalho",
+    "kind": "manuscript"
+  },
+  {
+    "id": "2-1-objetivo-geral",
+    "chapter": "2 OBJETIVOS",
+    "title": "2.1 Objetivo geral",
+    "kind": "manuscript"
+  },
+  {
+    "id": "2-2-objetivos-especificos",
+    "chapter": "2 OBJETIVOS",
+    "title": "2.2 Objetivos específicos",
+    "kind": "manuscript"
+  },
+  {
+    "id": "3-1-o-eletrocardiograma-de-12-derivacoes-e-a-pratica-clinica",
+    "chapter": "3 REVISÃO BIBLIOGRÁFICA",
+    "title": "3.1 O eletrocardiograma de 12 derivações e a prática clínica",
+    "kind": "manuscript"
+  },
+  {
+    "id": "3-2-aprendizado-profundo-aplicado-a-sinais-eletrocardiograficos",
+    "chapter": "3 REVISÃO BIBLIOGRÁFICA",
+    "title": "3.2 Aprendizado profundo aplicado a sinais eletrocardiográficos",
+    "kind": "manuscript"
+  },
+  {
+    "id": "3-3-autoencoders-e-representacoes-latentes-discretas",
+    "chapter": "3 REVISÃO BIBLIOGRÁFICA",
+    "title": "3.3 Autoencoders e representações latentes discretas",
+    "kind": "manuscript"
+  },
+  {
+    "id": "3-4-transformers-e-modelagem-autoregressiva",
+    "chapter": "3 REVISÃO BIBLIOGRÁFICA",
+    "title": "3.4 Transformers e modelagem autoregressiva",
+    "kind": "manuscript"
+  },
+  {
+    "id": "3-5-aprendizado-multimodal-entre-sinais-e-texto",
+    "chapter": "3 REVISÃO BIBLIOGRÁFICA",
+    "title": "3.5 Aprendizado multimodal entre sinais e texto",
+    "kind": "manuscript"
+  },
+  {
+    "id": "3-6-trabalhos-relacionados-e-lacuna-de-pesquisa",
+    "chapter": "3 REVISÃO BIBLIOGRÁFICA",
+    "title": "3.6 Trabalhos relacionados e lacuna de pesquisa",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-1",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.1 Visão geral do estudo",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-2",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.2 Base de dados",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-3",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.3 Pré-processamento dos sinais",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-4",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.4 Preparação dos laudos e construção dos rótulos",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-5",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.5 Divisão dos dados",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-6",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.6 Tokenizador VQ-VAE",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-7",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.7 Transformer condicionado por texto e derivação",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-8",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.8 Geração multiderivação condicionada por âncora",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-9",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.9 Classificador validador independente",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-10",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.10 Protocolo experimental",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-11",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.11 Métricas de avaliação",
+    "kind": "manuscript"
+  },
+  {
+    "id": "4-12",
+    "chapter": "4 METODOLOGIA",
+    "title": "4.12 Ambiente computacional e reprodutibilidade",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-1",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.1 Caracterização da base e dos rótulos",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-2",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.2 Reconstrução e representação discreta pelo VQ-VAE",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-3",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.3 Evolução dos experimentos de tokenização",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-4",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.4 Geração autoregressiva de uma derivação",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-5",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.5 Geração independente das derivações",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-6",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.6 Geração multiderivação condicionada por âncora",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-7",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.7 Desempenho do classificador validador",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-8",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.8 Fidelidade diagnóstica dos ECGs sintéticos",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-9",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.9 Estudos de ablação e análise dos erros",
+    "kind": "manuscript"
+  },
+  {
+    "id": "5-10",
+    "chapter": "5 RESULTADOS E DISCUSSÃO",
+    "title": "5.10 Limitações",
+    "kind": "manuscript"
+  },
+  {
+    "id": "6-1-sintese",
+    "chapter": "6 CONCLUSÕES",
+    "title": "6.1 Síntese dos resultados",
+    "kind": "manuscript"
+  },
+  {
+    "id": "6-2-contribuicoes",
+    "chapter": "6 CONCLUSÕES",
+    "title": "6.2 Contribuições",
+    "kind": "manuscript"
+  },
+  {
+    "id": "6-3-trabalhos-futuros",
+    "chapter": "6 CONCLUSÕES",
+    "title": "6.3 Trabalhos futuros",
+    "kind": "manuscript"
+  },
+  {
+    "id": "7-referencias",
+    "chapter": "7 REFERÊNCIAS",
+    "title": "7 Referências",
+    "kind": "manuscript"
+  }
+]

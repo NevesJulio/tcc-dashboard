@@ -1,0 +1,11 @@
+import {dirname,resolve,join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {mkdir,writeFile} from 'node:fs/promises';
+import {randomUUID} from 'node:crypto';
+import {createWritingStore} from './store.mjs';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
+const backup=await createWritingStore(join(root,'escrita')).backup();
+const folder=join(root,'backups-escrita');await mkdir(folder,{recursive:true});
+const path=join(folder,new Date().toISOString().replace(/[:.]/g,'-')+'-'+randomUUID()+'.writing-backup.json');
+await writeFile(path,JSON.stringify(backup,null,2),{flag:'wx'});
+console.log('Backup criado: '+path+'\nGuarde também uma cópia fora deste computador.');

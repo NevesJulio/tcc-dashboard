@@ -5,3 +5,9 @@ dist/
 
 # Manifesto de imagens reconstruído antes do dev/build/test
 src/data/muralPhotos.generated.json
+
+# Manuscrito, notas pessoais, versões e backups: somente no computador
+/escrita/
+/backups-escrita/
+*.writing-backup.json
+/Cópia de TCC_Julio_Neves .pdf
